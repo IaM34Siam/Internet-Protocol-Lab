@@ -1,0 +1,14 @@
+Database Name: regone
+Table Name: test
+The columns in the test table are:
+
+username
+
+id
+
+email
+
+password
+
+
+bakituk php code
